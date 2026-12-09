@@ -133,7 +133,7 @@ A Flask-based REST API supporting user authentication, JWT access and refresh to
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/409ba5/ani28-bit" alt="Anita's GitHub Contribution Graph" width="100%" />
+  <img src="https://ghchart.rshah.org/7AA2F7/ani28-bit" alt="Anita's GitHub Contribution Graph" width="100%" />
 </p>
 
 ---
