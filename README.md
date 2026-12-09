@@ -47,11 +47,12 @@
   <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase,postgres,oracle" alt="Databases" />
 </p>
 
-🚀 Deployment & Hosting
+### 🚀 Deployment & Hosting
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=vercel,docker" alt="Deployment and Hosting" />
 </p>
+
 ### 🔧 Developer Tools & Platforms
 
 <p align="left">
@@ -131,7 +132,9 @@ A Flask-based REST API supporting user authentication, JWT access and refresh to
 
 ## 📈 Contribution Activity
 
-\<p align="center">   \<img src="[https://ghchart.rshah.org/409ba5/ani28-bit](https://ghchart.rshah.org/409ba5/ani28-bit)" alt="Anita's GitHub Contribution Graph" width="100%" /> \</p>
+<p align="center">
+  <img src="https://ghchart.rshah.org/409ba5/ani28-bit" alt="Anita's GitHub Contribution Graph" width="100%" />
+</p>
 
 ---
 
