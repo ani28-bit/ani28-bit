@@ -15,8 +15,6 @@
 - 🎓 Studying **Software Engineering** at the **University of Dhaka**
 - 💻 Interested in **Software Development, Web Development, Machine Learning, Problem Solving, and Databases**
 - 🔭 Currently working on **SPL2 and other software development projects**
-- 🌱 Currently learning **CSS, JavaScript, Python, and Machine Learning**
-- 💬 Ask me about **Java, Python, C, C++, HTML, CSS, and SQL**
 - 🎯 Goal: To become a skilled Software Engineer and contribute to meaningful projects
 - 📧 Email: **bsse1601@gmail.com**
 - 🌐 Portfolio: [ani28-bit.github.io](https://ani28-bit.github.io)
@@ -40,15 +38,20 @@
 ### ⚙️ Backend Development & Frameworks
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=flask,spring" alt="Backend Frameworks" />
+  <img src="https://skillicons.dev/icons?i=flask,springboot,fastapi" alt="Backend Frameworks" />
 </p>
 
 ### 🗄️ Databases
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase" alt="Databases" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase,postgres,oracle" alt="Databases" />
 </p>
 
+🚀 Deployment & Hosting
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vercel,docker" alt="Deployment and Hosting" />
+</p>
 ### 🔧 Developer Tools & Platforms
 
 <p align="left">
@@ -128,9 +131,7 @@ A Flask-based REST API supporting user authentication, JWT access and refresh to
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ani28-bit&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity Graph" />
-</p>
+\<p align="center">   \<img src="[https://ghchart.rshah.org/409ba5/ani28-bit](https://ghchart.rshah.org/409ba5/ani28-bit)" alt="Anita's GitHub Contribution Graph" width="100%" /> \</p>
 
 ---
 
